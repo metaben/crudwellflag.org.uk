@@ -29,10 +29,13 @@ After the first [Stronger South Cotswolds](https://www.strongersouthcotswolds.co
 - Wessex Water
   - [Coast and River watch](https://www.wessexwater.co.uk/coast-and-rivers-watch-map)
   - [Network maps](https://developerservices.wessexwater.co.uk/network-maps) - water mains and sewers
-- [Top of the Poops](https://top-of-the-poops.org)
 - Rivers Trust
   - [Find your local trust](https://theriverstrust.org/about-us/member-trusts)
   - [Ecological health map](https://theriverstrust.org/ecology-map)
+- Sewage
+  - [Sewage Map](https://www.sewagemap.co.uk)
+  - [Top of the Poops](https://top-of-the-poops.org/constituency/south-cotswolds)
+  - [WaterWatch](https://water-watch.co.uk)
 
 ## General purpose maps
 
@@ -65,6 +68,7 @@ After the first [Stronger South Cotswolds](https://www.strongersouthcotswolds.co
 ## Other
 
 - [Flood Radar](https://www.floodradar.co.uk) - unofficial aggregator and flood warnings
+- [River Levels (Crudwell)](https://wilts.riverlevels.org.uk/crudwell) - the website built by Crudwell FLAG for local flood monitoring
 - [River Levels](https://riverlevels.uk/) - unofficial aggregator and flood warnings
 - [Open Infrastructure Map](https://openinframap.org) - power lines and solar farms
 - [Historic England Aerial Archaeology](https://historicengland.maps.arcgis.com/apps/webappviewer/index.html)
